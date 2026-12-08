@@ -24,7 +24,7 @@ USD millions. All ratios are analyst calculations, not company-reported metrics.
 
 ## Method
 
-- **Sample:** five issuers from the calendar-2025 screen of the SEC supplier-finance tag. Each row uses the issuer's own 10-K for the fiscal year shown.
+- **Sample:** five issuers selected from supplier-finance disclosures. AT&T's 10-K balance was verified in its filing note and later tagged in its 10-Q. Each row uses the issuer's own 10-K for the fiscal year shown.
 - **Debt:** interest-bearing borrowings plus disclosed finance leases, counted once whether they are embedded in debt lines or presented separately (as Walmart's are). Operating leases are excluded. Each company's debt lines are listed and reconciled on the `Debt inputs` tab.
 - **Cash:** cash and cash equivalents.
 - **EBITDA proxy:** GAAP operating income + depreciation and amortization (D&A). Genuine Parts does not print an operating-income line, so it is calculated as gross profit minus total operating expenses.
