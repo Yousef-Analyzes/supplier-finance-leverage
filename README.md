@@ -1,14 +1,14 @@
 # When Supplier Finance Changes the Leverage Picture
 
-A five-company credit case study using US 10-K disclosures made under ASU 2022-04.
+This case study uses five US companies' 10-K disclosures under ASU 2022-04 to examine how supplier finance affects net debt/EBITDA.
 
 ## Question
 
-Which company's net debt/EBITDA changes most if its disclosed supplier-finance obligations are treated as debt, and how persuasive is that treatment given its contract terms?
+Which company's net debt/EBITDA changes most when its disclosed supplier-finance obligations are treated as debt? Do its contract terms support that treatment?
 
 ## Answer
 
-Genuine Parts changes most. Its net debt/EBITDA rises by 2.13 turns, from 2.88x to 5.01x. Its note also contains the sample's strongest debt-like feature: the parent guarantees its subsidiaries' payments to the participating banks. However, the 30–360-day payment terms apply to the majority of Genuine Parts' suppliers and are agreed whether or not a supplier joins the program. The case for full reclassification is therefore moderate, not conclusive.
+Genuine Parts changes most. Its net debt/EBITDA rises by 2.13 turns, from 2.88x to 5.01x. The strongest debt-like feature in the sample is its parent's guarantee of subsidiaries' payments to participating banks. However, the 30–360-day payment terms apply to the majority of Genuine Parts' suppliers and are agreed whether or not a supplier joins the program. The case for full reclassification is therefore moderate, not conclusive.
 
 ![Baseline vs scenario leverage](leverage-baseline-vs-scenario.png)
 
@@ -100,7 +100,7 @@ python analyze.py
 
 The program reads `data/filing_inputs.csv`, calculates EBITDA as operating income plus D&A, and compares baseline `(debt - cash) / EBITDA` with `(debt + supplier-finance balance - cash) / EBITDA`. It checks all five rows against the saved values in the Excel workbook and writes `results/leverage_results.csv`. If a CSV input or calculated ratio disagrees with the workbook, it stops with an error. No extra packages or network access are needed.
 
-This is an **independent arithmetic implementation using manually sourced inputs**, not an automated SEC data feed or an independent check of the underlying filings. For source lines, period conventions, contract terms and judgment calls, use the workbook's `Input audit`, `Evidence` and `Debt inputs` tabs. The Python script does not model a cash-flow hit from withdrawal of a program.
+The script repeats the arithmetic using figures entered from the filings. It does not download SEC data or independently verify the figures against the filings. For source lines, period conventions, contract terms and judgment calls, use the workbook's `Input audit`, `Evidence` and `Debt inputs` tabs. The script does not model a cash-flow hit from withdrawal of a program.
 
 ## Sources
 
